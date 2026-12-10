@@ -1,21 +1,23 @@
 button {
-    background #f163bb
-    color: white;
+    background #f163bb;
+    color: rgb(187, 125, 245);
     padding: 12px 24px;
     border-radius: 99px;
     border: nome;
-
-button : hover 
-background #ec4899
-cursor: pointer;
-  
-
 }
-.music-card { 
-background: #1e293h
-padding: 20px 
-border - radius: 16px
-box - shadow: 0 10px 20px #0003;
-text - align: center;
+
+body {
+    background-color: rgb(189, 137, 238);
 }
  
+body {
+    text-align: center;
+}
+
+body {
+    font-size: 24px;
+}
+
+body {
+    margin: 40px;
+}
